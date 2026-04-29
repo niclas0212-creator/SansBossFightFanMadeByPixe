@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#050507">
+  <meta name="description" content="A custom Undertale-style Sans bossfight prototype with bones, gravity, blasters, and a survival menu loop.">
+  <title>Sans Custom Bossfight</title>
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="game-panel">
+      <header class="top-bar">
+        <div>
+          <p class="kicker">Undertale-Style Fangame</p>
+          <h1>Sans Bossfight</h1>
+        </div>
+        <div class="status-cluster" aria-label="Fight status">
+          <span id="roomLabel">Last Corridor</span>
+          <span>TURN <strong id="levelLabel">1</strong></span>
+          <span>HP <strong id="hpLabel">92 / 92</strong></span>
+        </div>
+      </header>
+
+      <div class="stage-wrap">
+        <canvas id="game" width="960" height="640" aria-label="Custom Undertale-style Sans bossfight"></canvas>
+        <div id="screenText" class="screen-text">Press Enter</div>
+        <div id="touchControls" class="touch-controls" aria-label="Touch controls">
+          <div id="touchJoystick" class="touch-joystick">
+            <div id="touchStick" class="touch-stick"></div>
+          </div>
+          <div class="touch-dpad" aria-label="Arrow controls">
+            <button class="touch-button touch-arrow touch-up" data-code="ArrowUp" type="button">▲</button>
+            <button class="touch-button touch-arrow touch-left" data-code="ArrowLeft" type="button">◀</button>
+            <button class="touch-button touch-arrow touch-right" data-code="ArrowRight" type="button">▶</button>
+            <button class="touch-button touch-arrow touch-down" data-code="ArrowDown" type="button">▼</button>
+          </div>
+          <div class="touch-buttons">
+            <button class="touch-button" data-code="KeyZ" type="button">Z</button>
+            <button class="touch-button" data-code="KeyX" type="button">X</button>
+            <button class="touch-button" data-code="KeyR" type="button">R</button>
+            <button class="touch-button" data-code="KeyM" type="button">M</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="command-bar">
+        <div><span class="key">Arrows</span><span>Move Soul</span></div>
+        <div><span class="key">Z</span><span class="key">Enter</span><span>Confirm</span></div>
+        <div><span class="key">X</span><span>Back / Skip Text</span></div>
+        <div><span class="key">R</span><span>Restart</span></div>
+        <div><span class="key">M</span><span>Music</span></div>
+        <div><span class="key">[</span><span class="key">]</span><span>Volume</span></div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="game.js?v=33"></script>
+</body>
+</html>
